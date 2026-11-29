@@ -4464,5 +4464,29 @@
     "status": "summarized",
     "processed_at": "2026-11-28T11:06:29.769305+09:00",
     "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2611.33262",
+    "title": "Onnx2TEE: Automated Graph-Aware Model Partitioning for TEE-based Edge AI Protection",
+    "pdf_url": "https://arxiv.org/pdf/2611.33262.pdf",
+    "status": "summarized",
+    "processed_at": "2026-11-29T09:46:31.523662+09:00",
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2611.34529",
+    "title": "AliceAI-Foundation-80B-A3B-Base",
+    "pdf_url": "https://arxiv.org/pdf/2611.34529.pdf",
+    "status": "summarized",
+    "processed_at": "2026-11-29T09:46:31.523662+09:00",
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2611.33098",
+    "title": "Delegent: A Multi-Agent Harness That Reduces Cost without Sacrificing Performance",
+    "pdf_url": "https://arxiv.org/pdf/2611.33098.pdf",
+    "status": "summarized",
+    "processed_at": "2026-11-29T09:46:31.523662+09:00",
+    "model": "gemini-2.5-flash"
   }
 ]
