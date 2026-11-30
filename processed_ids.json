@@ -4488,5 +4488,29 @@
     "status": "summarized",
     "processed_at": "2026-11-29T09:46:31.523662+09:00",
     "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2611.34907",
+    "title": "Agentic LongLive: Asynchronous Agentic Memory for Long Video Generation",
+    "pdf_url": "https://arxiv.org/pdf/2611.34907.pdf",
+    "status": "summarized",
+    "processed_at": "2026-11-30T10:31:39.016346+09:00",
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2611.34402",
+    "title": "Any-Rate: Half-Bit Multi-Precision LLM Quantization with Coded Bit-Planes",
+    "pdf_url": "https://arxiv.org/pdf/2611.34402.pdf",
+    "status": "summarized",
+    "processed_at": "2026-11-30T10:31:39.016346+09:00",
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2611.32755",
+    "title": "ReQOR: Operator-Discrepancy Subspace Repair for Quantization-Conditioned Backdoors in Large Language Models",
+    "pdf_url": "https://arxiv.org/pdf/2611.32755.pdf",
+    "status": "summarized",
+    "processed_at": "2026-11-30T10:31:39.016346+09:00",
+    "model": "gemini-2.5-flash"
   }
 ]
