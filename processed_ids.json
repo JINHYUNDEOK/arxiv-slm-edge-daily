@@ -4512,5 +4512,29 @@
     "status": "summarized",
     "processed_at": "2026-11-30T10:31:39.016346+09:00",
     "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2611.40458",
+    "title": "Enhancing sLLM Translation for the Construction Domain via Fine-tuning and Retrieval-Augmented Generation",
+    "pdf_url": "https://arxiv.org/pdf/2611.40458.pdf",
+    "status": "summarized",
+    "processed_at": "2026-12-01T18:01:53.598681+09:00",
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2611.38743",
+    "title": "SmartIntent: A Serverless Edge Intelligence Architecture with Local LLMs for Building Automation",
+    "pdf_url": "https://arxiv.org/pdf/2611.38743.pdf",
+    "status": "summarized",
+    "processed_at": "2026-12-01T18:01:53.598681+09:00",
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2611.38964",
+    "title": "Controlling Vocabulary, Syntax, and Length in Image Descriptions",
+    "pdf_url": "https://arxiv.org/pdf/2611.38964.pdf",
+    "status": "summarized",
+    "processed_at": "2026-12-01T18:01:53.598681+09:00",
+    "model": "gemini-2.5-flash"
   }
 ]
