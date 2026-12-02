@@ -4536,5 +4536,35 @@
     "status": "summarized",
     "processed_at": "2026-12-01T18:01:53.598681+09:00",
     "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.01891",
+    "title": "TranscribePsy-250M: Pareto-Optimal Multilingual Speech Recognition for On-Device Use",
+    "pdf_url": "https://arxiv.org/pdf/2612.01891.pdf",
+    "status": "pending",
+    "first_seen_at": "2026-12-03T00:43:53.952820+09:00",
+    "last_attempt_at": "2026-12-03T00:43:53.952820+09:00",
+    "attempts": 1,
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.01130",
+    "title": "Benchmarking Small Language Models for Legal Retrieval-Augmented Generation: Structural Validity, Citation Compliance, and Inference Efficiency",
+    "pdf_url": "https://arxiv.org/pdf/2612.01130.pdf",
+    "status": "pending",
+    "first_seen_at": "2026-12-03T00:43:53.952820+09:00",
+    "last_attempt_at": "2026-12-03T00:43:53.952820+09:00",
+    "attempts": 1,
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.00510",
+    "title": "Self-Improving AI Agents on Heterogeneous Edge-Cloud Hardware: Fundamentals, Framework, and Case Study",
+    "pdf_url": "https://arxiv.org/pdf/2612.00510.pdf",
+    "status": "pending",
+    "first_seen_at": "2026-12-03T00:43:53.952820+09:00",
+    "last_attempt_at": "2026-12-03T00:43:53.952820+09:00",
+    "attempts": 1,
+    "model": "gemini-2.5-flash"
   }
 ]
