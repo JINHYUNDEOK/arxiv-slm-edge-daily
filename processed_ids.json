@@ -4566,5 +4566,29 @@
     "last_attempt_at": "2026-12-03T00:43:53.952820+09:00",
     "attempts": 1,
     "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.03585",
+    "title": "Fine-Tuning Large Models on Smaller GPUs: Does Streaming the Model One Layer at a Time (Layer-Streamed QLoRA) Match Standard QLoRA?",
+    "pdf_url": "https://arxiv.org/pdf/2612.03585.pdf",
+    "status": "summarized",
+    "processed_at": "2026-12-04T05:15:41.256290+09:00",
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.01473",
+    "title": "Help Is Not Always a Cost: Difficulty-Aware RL for Efficient Hybrid Intelligence",
+    "pdf_url": "https://arxiv.org/pdf/2612.01473.pdf",
+    "status": "summarized",
+    "processed_at": "2026-12-04T05:15:41.256290+09:00",
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.04106",
+    "title": "Multi-Task Post-Training of Small Language Models for Industrial Job-Person Matching: From SFT Cold-Start to Reinforcement Learning",
+    "pdf_url": "https://arxiv.org/pdf/2612.04106.pdf",
+    "status": "summarized",
+    "processed_at": "2026-12-04T05:15:41.256290+09:00",
+    "model": "gemini-2.5-flash"
   }
 ]
