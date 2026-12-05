@@ -4590,5 +4590,13 @@
     "status": "summarized",
     "processed_at": "2026-12-04T05:15:41.256290+09:00",
     "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.05231",
+    "title": "When Does Fine-Tuning Overtake Prompting? An Accuracy and Cost Analysis of Small Language Models on Narrow Tasks",
+    "pdf_url": "https://arxiv.org/pdf/2612.05231.pdf",
+    "status": "summarized",
+    "processed_at": "2026-12-05T11:00:08.310772+09:00",
+    "model": "gemini-2.5-flash"
   }
 ]
