@@ -4598,5 +4598,29 @@
     "status": "summarized",
     "processed_at": "2026-12-05T11:00:08.310772+09:00",
     "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.02758",
+    "title": "Beyond Binary Benchmarks: Telemetry-Grounded Evaluation of On-Device Computer-Using Agents",
+    "pdf_url": "https://arxiv.org/pdf/2612.02758.pdf",
+    "status": "summarized",
+    "processed_at": "2026-12-06T10:07:16.328217+09:00",
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.05680",
+    "title": "Guará 0.8B: A Small Language Model for Brazilian Contexts",
+    "pdf_url": "https://arxiv.org/pdf/2612.05680.pdf",
+    "status": "summarized",
+    "processed_at": "2026-12-06T10:07:16.328217+09:00",
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.03321",
+    "title": "Coupled Activation Flow and Submodular Path Selection for Context-Bounded Knowledge Graph Question Answering",
+    "pdf_url": "https://arxiv.org/pdf/2612.03321.pdf",
+    "status": "summarized",
+    "processed_at": "2026-12-06T10:07:16.328217+09:00",
+    "model": "gemini-2.5-flash"
   }
 ]
