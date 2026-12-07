@@ -4622,5 +4622,35 @@
     "status": "summarized",
     "processed_at": "2026-12-06T10:07:16.328217+09:00",
     "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.02766",
+    "title": "Predicting End-to-End Fine-Tuning Time for Generative Language Models",
+    "pdf_url": "https://arxiv.org/pdf/2612.02766.pdf",
+    "status": "pending",
+    "first_seen_at": "2026-12-07T10:25:16.459367+09:00",
+    "last_attempt_at": "2026-12-07T10:25:16.459367+09:00",
+    "attempts": 1,
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.05193",
+    "title": "PalmEV: Edge AI for Confined-Space Navigation on a Palm-Sized Drone Using Monocular Embedded Event-Based Vision",
+    "pdf_url": "https://arxiv.org/pdf/2612.05193.pdf",
+    "status": "pending",
+    "first_seen_at": "2026-12-07T10:25:16.459367+09:00",
+    "last_attempt_at": "2026-12-07T10:25:16.459367+09:00",
+    "attempts": 1,
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.04917",
+    "title": "Rule2Referee: An Efficient Referee Framework for Functional Fitness via Rulebook and Video Alignment",
+    "pdf_url": "https://arxiv.org/pdf/2612.04917.pdf",
+    "status": "pending",
+    "first_seen_at": "2026-12-07T10:25:16.459367+09:00",
+    "last_attempt_at": "2026-12-07T10:25:16.459367+09:00",
+    "attempts": 1,
+    "model": "gemini-2.5-flash"
   }
 ]
