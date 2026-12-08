@@ -4652,5 +4652,35 @@
     "last_attempt_at": "2026-12-07T10:25:16.459367+09:00",
     "attempts": 1,
     "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.10761",
+    "title": "GeoPaRa: Closed-Form Optimal Merging of Projection Adapters on the Grassmannian",
+    "pdf_url": "https://arxiv.org/pdf/2612.10761.pdf",
+    "status": "pending",
+    "first_seen_at": "2026-12-08T15:30:40.463466+09:00",
+    "last_attempt_at": "2026-12-08T15:30:40.463466+09:00",
+    "attempts": 1,
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.08353",
+    "title": "SLM Reasons, LLM Advises: A Cost-Efficient Collaborative Reasoning Framework",
+    "pdf_url": "https://arxiv.org/pdf/2612.08353.pdf",
+    "status": "pending",
+    "first_seen_at": "2026-12-08T15:30:40.463466+09:00",
+    "last_attempt_at": "2026-12-08T15:30:40.463466+09:00",
+    "attempts": 1,
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.07314",
+    "title": "Watching the Forward Pass: Planted Sparse Payloads under Weight Audits, Excision and a Runtime Activation Monitor in Small Language Models",
+    "pdf_url": "https://arxiv.org/pdf/2612.07314.pdf",
+    "status": "pending",
+    "first_seen_at": "2026-12-08T15:30:40.463466+09:00",
+    "last_attempt_at": "2026-12-08T15:30:40.463466+09:00",
+    "attempts": 1,
+    "model": "gemini-2.5-flash"
   }
 ]
