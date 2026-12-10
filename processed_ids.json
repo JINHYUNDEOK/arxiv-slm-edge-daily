@@ -4712,5 +4712,29 @@
     "last_attempt_at": "2026-12-09T13:15:35.107557+09:00",
     "attempts": 1,
     "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.12439",
+    "title": "GuardMem: A Risk-Aware Gated Long-Term Memory System for IoT Edge Agents",
+    "pdf_url": "https://arxiv.org/pdf/2612.12439.pdf",
+    "status": "summarized",
+    "processed_at": "2026-12-10T17:29:42.857154+09:00",
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.14239",
+    "title": "Knack: Sample-Efficient On-the-Job Learning for Fixed-Option and Ranking Tasks",
+    "pdf_url": "https://arxiv.org/pdf/2612.14239.pdf",
+    "status": "summarized",
+    "processed_at": "2026-12-10T17:29:42.857154+09:00",
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.15396",
+    "title": "SwitchXL-Think - Pick Any Language of Thought: A Cold-Start Recipe for Switchable Reasoning Languages in LLMs",
+    "pdf_url": "https://arxiv.org/pdf/2612.15396.pdf",
+    "status": "summarized",
+    "processed_at": "2026-12-10T17:29:42.857154+09:00",
+    "model": "gemini-2.5-flash"
   }
 ]
