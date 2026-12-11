@@ -4736,5 +4736,35 @@
     "status": "summarized",
     "processed_at": "2026-12-10T17:29:42.857154+09:00",
     "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.17062",
+    "title": "From Contrastive Embeddings to Generative Manifolds: Vocabulary-Free Output Heads for Small Language Models",
+    "pdf_url": "https://arxiv.org/pdf/2612.17062.pdf",
+    "status": "pending",
+    "first_seen_at": "2026-12-11T18:49:36.346576+09:00",
+    "last_attempt_at": "2026-12-11T18:49:36.346576+09:00",
+    "attempts": 1,
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.15995",
+    "title": "On the Robustness of Small Language Models for Smishing Detection Against Adversarial Text Perturbations",
+    "pdf_url": "https://arxiv.org/pdf/2612.15995.pdf",
+    "status": "pending",
+    "first_seen_at": "2026-12-11T18:49:36.346576+09:00",
+    "last_attempt_at": "2026-12-11T18:49:36.346576+09:00",
+    "attempts": 1,
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.15974",
+    "title": "When Logits Lie: Attacking and Defending Federated LLM Distillation",
+    "pdf_url": "https://arxiv.org/pdf/2612.15974.pdf",
+    "status": "pending",
+    "first_seen_at": "2026-12-11T18:49:36.346576+09:00",
+    "last_attempt_at": "2026-12-11T18:49:36.346576+09:00",
+    "attempts": 1,
+    "model": "gemini-2.5-flash"
   }
 ]
