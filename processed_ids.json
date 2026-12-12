@@ -4766,5 +4766,29 @@
     "last_attempt_at": "2026-12-11T18:49:36.346576+09:00",
     "attempts": 1,
     "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.16213",
+    "title": "Early Hallucination Detection in Small Language Models via Confidence Trajectories",
+    "pdf_url": "https://arxiv.org/pdf/2612.16213.pdf",
+    "status": "summarized",
+    "processed_at": "2026-12-12T19:14:22.940865+09:00",
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.15016",
+    "title": "Multi-LoRA Training: Synchronization Is All Devices Don't Need",
+    "pdf_url": "https://arxiv.org/pdf/2612.15016.pdf",
+    "status": "summarized",
+    "processed_at": "2026-12-12T19:14:22.940865+09:00",
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.16742",
+    "title": "When the Gain Is in the Ruler: Criteria, Sampling, and Models: Quantifying Measurement Sensitivity in Post-Training and Agent Evaluation",
+    "pdf_url": "https://arxiv.org/pdf/2612.16742.pdf",
+    "status": "summarized",
+    "processed_at": "2026-12-12T19:14:22.940865+09:00",
+    "model": "gemini-2.5-flash"
   }
 ]
