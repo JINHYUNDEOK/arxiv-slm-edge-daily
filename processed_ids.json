@@ -4790,5 +4790,13 @@
     "status": "summarized",
     "processed_at": "2026-12-12T19:14:22.940865+09:00",
     "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.16559",
+    "title": "Small Language Models for Verified OpenQASM State Preparation",
+    "pdf_url": "https://arxiv.org/pdf/2612.16559.pdf",
+    "status": "summarized",
+    "processed_at": "2026-12-13T17:06:11.913376+09:00",
+    "model": "gemini-2.5-flash"
   }
 ]
