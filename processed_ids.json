@@ -4798,5 +4798,29 @@
     "status": "summarized",
     "processed_at": "2026-12-13T17:06:11.913376+09:00",
     "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.17860",
+    "title": "CHARMED: Coordinating Harnesses and Agentic Retrieval for Medication Recommendation",
+    "pdf_url": "https://arxiv.org/pdf/2612.17860.pdf",
+    "status": "summarized",
+    "processed_at": "2026-12-14T17:42:09.534804+09:00",
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.17989",
+    "title": "SplitFT: Device-Server Pipeline Parallelism for Heterogeneity-Aware Split Federated Fine-Tuning",
+    "pdf_url": "https://arxiv.org/pdf/2612.17989.pdf",
+    "status": "summarized",
+    "processed_at": "2026-12-14T17:42:09.534804+09:00",
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.17862",
+    "title": "Where Does 4-Bit Quantization Break the Safety of Vision-Language Models?",
+    "pdf_url": "https://arxiv.org/pdf/2612.17862.pdf",
+    "status": "summarized",
+    "processed_at": "2026-12-14T17:42:09.534804+09:00",
+    "model": "gemini-2.5-flash"
   }
 ]
