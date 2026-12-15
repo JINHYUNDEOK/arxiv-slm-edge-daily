@@ -4822,5 +4822,29 @@
     "status": "summarized",
     "processed_at": "2026-12-14T17:42:09.534804+09:00",
     "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.20252",
+    "title": "From ICL to SFT: Rethinking Workload-Adapted Enterprise NL-to-SQL with Fine-Tuned SLMs",
+    "pdf_url": "https://arxiv.org/pdf/2612.20252.pdf",
+    "status": "summarized",
+    "processed_at": "2026-12-15T23:45:55.520124+09:00",
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.19580",
+    "title": "A Constraint-Aware Decision Framework for Resource-Efficient SLM Fine-Tuning",
+    "pdf_url": "https://arxiv.org/pdf/2612.19580.pdf",
+    "status": "summarized",
+    "processed_at": "2026-12-15T23:45:55.520124+09:00",
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.20965",
+    "title": "Curriculum-Aligned Formal Program Specification Using a Locally Fine-Tuned Small Language Model: Benchmark Evaluation and Student Perceptions",
+    "pdf_url": "https://arxiv.org/pdf/2612.20965.pdf",
+    "status": "summarized",
+    "processed_at": "2026-12-15T23:45:55.520124+09:00",
+    "model": "gemini-2.5-flash"
   }
 ]
