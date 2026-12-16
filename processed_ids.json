@@ -4846,5 +4846,35 @@
     "status": "summarized",
     "processed_at": "2026-12-15T23:45:55.520124+09:00",
     "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.23323",
+    "title": "Fewer Flags, More Silent Failures: Verifier-Guided Repair Shifts Risk onto the Human Reviewer of SLM-Written Clinical Workflows",
+    "pdf_url": "https://arxiv.org/pdf/2612.23323.pdf",
+    "status": "pending",
+    "first_seen_at": "2026-12-16T17:58:28.259249+09:00",
+    "last_attempt_at": "2026-12-16T17:58:28.259249+09:00",
+    "attempts": 1,
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.24385",
+    "title": "SALTQ: Saliency-Allocated Low-Bit Trainability for Quantized LLM Fine-Tuning",
+    "pdf_url": "https://arxiv.org/pdf/2612.24385.pdf",
+    "status": "pending",
+    "first_seen_at": "2026-12-16T17:58:28.259249+09:00",
+    "last_attempt_at": "2026-12-16T17:58:28.259249+09:00",
+    "attempts": 1,
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.23864",
+    "title": "Warnan: Large-Scale Nepali Language Adaptation through Continual Pretraining and Instruction Tuning",
+    "pdf_url": "https://arxiv.org/pdf/2612.23864.pdf",
+    "status": "pending",
+    "first_seen_at": "2026-12-16T17:58:28.259249+09:00",
+    "last_attempt_at": "2026-12-16T17:58:28.259249+09:00",
+    "attempts": 1,
+    "model": "gemini-2.5-flash"
   }
 ]
