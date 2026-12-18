@@ -4876,5 +4876,29 @@
     "last_attempt_at": "2026-12-16T17:58:28.259249+09:00",
     "attempts": 1,
     "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.28037",
+    "title": "How Much Can Small Language Models Learn on the Job? Measuring the Learning Potential of Notes, Retrieval and LoRA for Tool Use",
+    "pdf_url": "https://arxiv.org/pdf/2612.28037.pdf",
+    "status": "summarized",
+    "processed_at": "2026-12-19T07:59:30.362208+09:00",
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.27546",
+    "title": "Mobilizing Patient Outcome Analysis by Small Language Models",
+    "pdf_url": "https://arxiv.org/pdf/2612.27546.pdf",
+    "status": "summarized",
+    "processed_at": "2026-12-19T07:59:30.362208+09:00",
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.28330",
+    "title": "FaithKV: Diagnosing and Mitigating Faithfulness Collapse in Heterogeneous KV-Cache Collaboration",
+    "pdf_url": "https://arxiv.org/pdf/2612.28330.pdf",
+    "status": "summarized",
+    "processed_at": "2026-12-19T07:59:30.362208+09:00",
+    "model": "gemini-2.5-flash"
   }
 ]
