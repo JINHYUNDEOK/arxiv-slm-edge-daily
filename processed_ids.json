@@ -4900,5 +4900,13 @@
     "status": "summarized",
     "processed_at": "2026-12-19T07:59:30.362208+09:00",
     "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.28376",
+    "title": "AI-Powered Text-to-SQL System for Large Databases",
+    "pdf_url": "https://arxiv.org/pdf/2612.28376.pdf",
+    "status": "summarized",
+    "processed_at": "2026-12-20T07:28:09.145147+09:00",
+    "model": "gemini-2.5-flash"
   }
 ]
