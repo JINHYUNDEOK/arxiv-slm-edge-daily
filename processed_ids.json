@@ -4908,5 +4908,35 @@
     "status": "summarized",
     "processed_at": "2026-12-20T07:28:09.145147+09:00",
     "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.29083",
+    "title": "Transfer Learning of a Neural Ship Hydrodynamics Surrogate across Vessel Families",
+    "pdf_url": "https://arxiv.org/pdf/2612.29083.pdf",
+    "status": "pending",
+    "first_seen_at": "2026-12-21T07:40:48.175292+09:00",
+    "last_attempt_at": "2026-12-21T07:40:48.175292+09:00",
+    "attempts": 1,
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.28778",
+    "title": "Weights Aren not Enough: Weight-Space LoRA Backdoor Detection Measures Training Distribution, Not Backdoors",
+    "pdf_url": "https://arxiv.org/pdf/2612.28778.pdf",
+    "status": "pending",
+    "first_seen_at": "2026-12-21T07:40:48.175292+09:00",
+    "last_attempt_at": "2026-12-21T07:40:48.175292+09:00",
+    "attempts": 1,
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.28003",
+    "title": "KART: Key-Value Adapter for Rig Transfer to Generalize a Driving VLA Across Vehicle Platforms",
+    "pdf_url": "https://arxiv.org/pdf/2612.28003.pdf",
+    "status": "pending",
+    "first_seen_at": "2026-12-21T07:40:48.175292+09:00",
+    "last_attempt_at": "2026-12-21T07:40:48.175292+09:00",
+    "attempts": 1,
+    "model": "gemini-2.5-flash"
   }
 ]
