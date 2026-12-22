@@ -4938,5 +4938,35 @@
     "last_attempt_at": "2026-12-21T07:40:48.175292+09:00",
     "attempts": 1,
     "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.31221",
+    "title": "jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities",
+    "pdf_url": "https://arxiv.org/pdf/2612.31221.pdf",
+    "status": "pending",
+    "first_seen_at": "2026-12-22T10:45:27.733962+09:00",
+    "last_attempt_at": "2026-12-22T10:45:27.733962+09:00",
+    "attempts": 1,
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.29764",
+    "title": "How Many Adapters Does a Mixture-of-Experts Model Need? Shared Expert Adapters for Efficient Tuning and Multi-Tenant Serving",
+    "pdf_url": "https://arxiv.org/pdf/2612.29764.pdf",
+    "status": "pending",
+    "first_seen_at": "2026-12-22T10:45:27.733962+09:00",
+    "last_attempt_at": "2026-12-22T10:45:27.733962+09:00",
+    "attempts": 1,
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.29724",
+    "title": "Zero-LLM Cross-Lingual Graph-Constrained MCP Dispatch: Non-Bijective Statutory Chaining, Split-Conformal Abstention, and the Linear-Readout Expressivity Dichotomy",
+    "pdf_url": "https://arxiv.org/pdf/2612.29724.pdf",
+    "status": "pending",
+    "first_seen_at": "2026-12-22T10:45:27.733962+09:00",
+    "last_attempt_at": "2026-12-22T10:45:27.733962+09:00",
+    "attempts": 1,
+    "model": "gemini-2.5-flash"
   }
 ]
