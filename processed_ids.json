@@ -4992,5 +4992,29 @@
     "status": "summarized",
     "processed_at": "2026-12-23T08:55:42.341206+09:00",
     "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.37363",
+    "title": "Info-Store: Multimodal Information Stores for Long Context Compression",
+    "pdf_url": "https://arxiv.org/pdf/2612.37363.pdf",
+    "status": "summarized",
+    "processed_at": "2026-12-24T08:48:47.190081+09:00",
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.37709",
+    "title": "FuseSpec: Draft and Verify in Parallel with a Unified Model for Efficient Self-Speculative Decoding",
+    "pdf_url": "https://arxiv.org/pdf/2612.37709.pdf",
+    "status": "summarized",
+    "processed_at": "2026-12-24T08:48:47.190081+09:00",
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.37213",
+    "title": "What Transformer FFNs Never See: Theory, Diagnosis, and Lightweight Remediation",
+    "pdf_url": "https://arxiv.org/pdf/2612.37213.pdf",
+    "status": "summarized",
+    "processed_at": "2026-12-24T08:48:47.190081+09:00",
+    "model": "gemini-2.5-flash"
   }
 ]
