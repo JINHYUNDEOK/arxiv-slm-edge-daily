@@ -5016,5 +5016,35 @@
     "status": "summarized",
     "processed_at": "2026-12-24T08:48:47.190081+09:00",
     "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.39059",
+    "title": "Production Debiasing of Open Multilingual MoE Models: Same-Base Distillation, Orthogonal Merging, and Safety Recovery",
+    "pdf_url": "https://arxiv.org/pdf/2612.39059.pdf",
+    "status": "pending",
+    "first_seen_at": "2026-12-25T08:41:34.586248+09:00",
+    "last_attempt_at": "2026-12-25T08:41:34.586248+09:00",
+    "attempts": 1,
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.39364",
+    "title": "With Secret Steps, Thou Walkest: Privacy-Aware Continual Gait Recognition with Task-Specific Modulation and Wavelet Replay",
+    "pdf_url": "https://arxiv.org/pdf/2612.39364.pdf",
+    "status": "pending",
+    "first_seen_at": "2026-12-25T08:41:34.586248+09:00",
+    "last_attempt_at": "2026-12-25T08:41:34.586248+09:00",
+    "attempts": 1,
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.39189",
+    "title": "MetaEnv: Learning to Build an Agent-Native World",
+    "pdf_url": "https://arxiv.org/pdf/2612.39189.pdf",
+    "status": "pending",
+    "first_seen_at": "2026-12-25T08:41:34.586248+09:00",
+    "last_attempt_at": "2026-12-25T08:41:34.586248+09:00",
+    "attempts": 1,
+    "model": "gemini-2.5-flash"
   }
 ]
