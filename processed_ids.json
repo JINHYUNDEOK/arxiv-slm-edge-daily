@@ -5046,5 +5046,29 @@
     "last_attempt_at": "2026-12-25T08:41:34.586248+09:00",
     "attempts": 1,
     "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.39825",
+    "title": "HandyMem: A Live Conversational Memory System for Edge Devices",
+    "pdf_url": "https://arxiv.org/pdf/2612.39825.pdf",
+    "status": "summarized",
+    "processed_at": "2026-12-26T08:30:37.691376+09:00",
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.41123",
+    "title": "Role-aware clinical question answering using Large Language Models in Intensive Care: Dataset Development and Experimental Evaluation",
+    "pdf_url": "https://arxiv.org/pdf/2612.41123.pdf",
+    "status": "summarized",
+    "processed_at": "2026-12-26T08:30:37.691376+09:00",
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.39824",
+    "title": "Design and Analysis of Nano Medical Foundation Models",
+    "pdf_url": "https://arxiv.org/pdf/2612.39824.pdf",
+    "status": "summarized",
+    "processed_at": "2026-12-26T08:30:37.691376+09:00",
+    "model": "gemini-2.5-flash"
   }
 ]
