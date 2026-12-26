@@ -5070,5 +5070,35 @@
     "status": "summarized",
     "processed_at": "2026-12-26T08:30:37.691376+09:00",
     "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.39960",
+    "title": "Local Large Language Models on a Consumer Mac Approach Cloud Accuracy but Lag on Long Contexts",
+    "pdf_url": "https://arxiv.org/pdf/2612.39960.pdf",
+    "status": "pending",
+    "first_seen_at": "2026-12-27T07:57:13.344178+09:00",
+    "last_attempt_at": "2026-12-27T07:57:13.344178+09:00",
+    "attempts": 1,
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.41219",
+    "title": "MIF-Diag: LLM-based metric-log fusion for metrics-insufficient fault diagnosis in big-data platforms",
+    "pdf_url": "https://arxiv.org/pdf/2612.41219.pdf",
+    "status": "pending",
+    "first_seen_at": "2026-12-27T07:57:13.344178+09:00",
+    "last_attempt_at": "2026-12-27T07:57:13.344178+09:00",
+    "attempts": 1,
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.41077",
+    "title": "FactorLLM1.0 Technical Report",
+    "pdf_url": "https://arxiv.org/pdf/2612.41077.pdf",
+    "status": "pending",
+    "first_seen_at": "2026-12-27T07:57:13.344178+09:00",
+    "last_attempt_at": "2026-12-27T07:57:13.344178+09:00",
+    "attempts": 1,
+    "model": "gemini-2.5-flash"
   }
 ]
