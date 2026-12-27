@@ -5100,5 +5100,29 @@
     "last_attempt_at": "2026-12-27T07:57:13.344178+09:00",
     "attempts": 1,
     "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.40958",
+    "title": "CoLES: A Continual Learning Evaluation Suite for Forgetting and Plasticity in LLM Post-Training",
+    "pdf_url": "https://arxiv.org/pdf/2612.40958.pdf",
+    "status": "summarized",
+    "processed_at": "2026-12-28T08:08:39.993692+09:00",
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.38017",
+    "title": "Small Language Models as Autonomous Operational Agents",
+    "pdf_url": "https://arxiv.org/pdf/2612.38017.pdf",
+    "status": "summarized",
+    "processed_at": "2026-12-28T08:08:39.993692+09:00",
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.36316",
+    "title": "AquaPIC: Boosting On-device LLM Quantization via Prefetching Input-wise Compensation",
+    "pdf_url": "https://arxiv.org/pdf/2612.36316.pdf",
+    "status": "summarized",
+    "processed_at": "2026-12-28T08:08:39.993692+09:00",
+    "model": "gemini-2.5-flash"
   }
 ]
