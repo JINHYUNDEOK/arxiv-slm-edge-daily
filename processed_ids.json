@@ -5154,5 +5154,29 @@
     "last_attempt_at": "2026-12-29T11:33:51.006566+09:00",
     "attempts": 1,
     "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.45385",
+    "title": "LexA: Scaling Language Model Adaptation Beyond GPU Memory",
+    "pdf_url": "https://arxiv.org/pdf/2612.45385.pdf",
+    "status": "summarized",
+    "processed_at": "2026-12-30T09:55:46.910222+09:00",
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.44020",
+    "title": "Sim-to-Real Distillation and Adapter Scaling for Autonomous Laboratory Agents",
+    "pdf_url": "https://arxiv.org/pdf/2612.44020.pdf",
+    "status": "summarized",
+    "processed_at": "2026-12-30T09:55:46.910222+09:00",
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.44512",
+    "title": "QUESO: Storage-Assisted Quantization Error Compensation for On-Device LLM Inference",
+    "pdf_url": "https://arxiv.org/pdf/2612.44512.pdf",
+    "status": "summarized",
+    "processed_at": "2026-12-30T09:55:46.910222+09:00",
+    "model": "gemini-2.5-flash"
   }
 ]
