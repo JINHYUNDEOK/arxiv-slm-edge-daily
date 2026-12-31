@@ -5178,5 +5178,13 @@
     "status": "summarized",
     "processed_at": "2026-12-30T09:55:46.910222+09:00",
     "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.46551",
+    "title": "SLIM-Q: Empirical Analysis of Tied-Embedding Compression, Vocabulary Pruning, and Asymmetric Quantization for Edge SLMs",
+    "pdf_url": "https://arxiv.org/pdf/2612.46551.pdf",
+    "status": "summarized",
+    "processed_at": "2026-12-31T09:36:04.326057+09:00",
+    "model": "gemini-2.5-flash"
   }
 ]
