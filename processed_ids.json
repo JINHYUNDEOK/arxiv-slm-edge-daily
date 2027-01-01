@@ -5186,5 +5186,21 @@
     "status": "summarized",
     "processed_at": "2026-12-31T09:36:04.326057+09:00",
     "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.48084",
+    "title": "SAGE: Schema-Aware Generation of Differentially Private Synthetic Tabular Data with Small Language Models",
+    "pdf_url": "https://arxiv.org/pdf/2612.48084.pdf",
+    "status": "summarized",
+    "processed_at": "2027-01-01T09:52:37.912508+09:00",
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.48121",
+    "title": "Reasoning-Privileged Answer-First Tuning: Zero-Decode Language Models for Efficient Decision Tasks",
+    "pdf_url": "https://arxiv.org/pdf/2612.48121.pdf",
+    "status": "summarized",
+    "processed_at": "2027-01-01T09:52:37.912508+09:00",
+    "model": "gemini-2.5-flash"
   }
 ]
