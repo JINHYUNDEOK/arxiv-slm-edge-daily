@@ -5202,5 +5202,29 @@
     "status": "summarized",
     "processed_at": "2027-01-01T09:52:37.912508+09:00",
     "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.49216",
+    "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+    "pdf_url": "https://arxiv.org/pdf/2612.49216.pdf",
+    "status": "summarized",
+    "processed_at": "2027-01-02T09:53:10.151064+09:00",
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.50328",
+    "title": "EntroMCU: A Hardware-Algorithm Vision for LLM Inference on Microcontrollers",
+    "pdf_url": "https://arxiv.org/pdf/2612.50328.pdf",
+    "status": "summarized",
+    "processed_at": "2027-01-02T09:53:10.151064+09:00",
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "arxiv_id": "2612.50325",
+    "title": "Risk-Regularized Spectral Recycling for Continual Low-Rank Adaptation",
+    "pdf_url": "https://arxiv.org/pdf/2612.50325.pdf",
+    "status": "summarized",
+    "processed_at": "2027-01-02T09:53:10.151064+09:00",
+    "model": "gemini-2.5-flash"
   }
 ]
